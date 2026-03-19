@@ -6,7 +6,6 @@ export default function Navbar() {
   const path = usePathname();
   const links = [
     { href: "/", label: "Home" },
-    { href: "/projects", label: "Projects" },
     { href: "/contact", label: "Contact" },
   ];
   return (

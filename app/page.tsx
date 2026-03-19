@@ -28,8 +28,7 @@ export default function Home() {
               parentClassName="text-lg md:text-xl text-white/80"
             />
             <div className="mt-10 flex gap-3">
-              <a href="/projects" className="glass px-5 py-3 rounded-xl hover:bg-white/10 transition">View Projects</a>
-              <a href="/contact" className="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 transition border border-white/10">Contact</a>
+              <a href="/contact" className="glass px-5 py-3 rounded-xl hover:bg-white/10 transition">Contact</a>
             </div>
           </div>
         </section>
